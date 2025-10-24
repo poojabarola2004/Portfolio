@@ -1,4 +1,5 @@
-import { GraduationCap, Code, Brain, Rocket } from "lucide-react";
+import { GraduationCap, Code, Brain, Rocket, Download, Eye } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 
 const About = () => {
@@ -28,11 +29,25 @@ const About = () => {
               student at <span className="font-semibold">Graphic Era Hill University</span>, currently 
               working as a <span className="font-semibold text-primary">Software Developer</span>.
             </p>
-            <p className="text-lg text-muted-foreground leading-relaxed">
+            <p className="text-lg text-muted-foreground leading-relaxed mb-6">
               Passionate Software Developer skilled in web development and AI workflow automation. 
               Experienced in building responsive web apps with React, Node.js, and JavaScript, while 
               leveraging AI tools like n8n and OpenAI APIs to create intelligent, user-centric solutions.
             </p>
+            <div className="flex flex-wrap justify-center gap-3 pt-4">
+              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                <Button size="lg" className="shadow-custom-md hover:shadow-custom-lg transition-base">
+                  <Eye className="mr-2 h-5 w-5" />
+                  View Resume
+                </Button>
+              </a>
+              <a href="/resume.pdf" download="Pooja_Barola_Resume.pdf">
+                <Button size="lg" variant="outline" className="shadow-custom-md hover:shadow-custom-lg transition-base">
+                  <Download className="mr-2 h-5 w-5" />
+                  Download
+                </Button>
+              </a>
+            </div>
           </Card>
         </div>
 

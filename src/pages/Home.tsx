@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { ArrowRight, Code2, Sparkles, Cpu } from "lucide-react";
+import { ArrowRight, Code2, Sparkles, Cpu, Download, Eye } from "lucide-react";
 import profileImage from "@/assets/profile-pooja.jpg";
 
 const Home = () => {
@@ -49,6 +49,21 @@ const Home = () => {
                     Contact Me
                   </Button>
                 </Link>
+              </div>
+              
+              <div className="flex flex-wrap gap-3 pt-4">
+                <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                  <Button size="lg" variant="secondary" className="shadow-custom-sm hover:shadow-custom-md transition-base">
+                    <Eye className="mr-2 h-4 w-4" />
+                    View Resume
+                  </Button>
+                </a>
+                <a href="/resume.pdf" download="Pooja_Barola_Resume.pdf">
+                  <Button size="lg" variant="outline" className="shadow-custom-sm hover:shadow-custom-md transition-base">
+                    <Download className="mr-2 h-4 w-4" />
+                    Download
+                  </Button>
+                </a>
               </div>
               
               {/* Stats */}
